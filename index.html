@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>ScrollFuel Shop</title>
+</head>
+<body>
+
+    <nav>
+        <h2>ScrollFuel</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Product</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="cart.html">Cart (<span id="cartCount">0</span>)</a></li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        <h1>Welcome to ScrollFuel</h1>
+        <p>A simple and clean single page e-commerce web app.</p>
+    </section>
+
+    <section id="products">
+        <h2>Our Products</h2>
+        <div class="product-list">
+            <div class="product">
+                <img src="assets/ac.jpg" alt="Bluefin AC">
+                <h3>Bluefin AC</h3>
+                <p>Smart cooling split AC.</p>
+                <span>₹24999</span>
+                <button onclick="addToCart('Bluefin AC')">Add to Cart</button>
+                <button onclick="buyNow()">Buy</button>
+            </div>
+
+            <div class="product">
+                <img src="assets/bat.jpg" alt="Smart Cricket Bat">
+                <h3>Cricket Bat</h3>
+                <p>Premium grade willow bat.</p>
+                <span>₹499</span>
+                <button onclick="addToCart('Cricket Bat')">Add to Cart</button>
+                <button onclick="buyNow()">Buy</button>
+            </div>
+
+            <div class="product">
+                <img src="assets/boat_headphone.jpg" alt="Headphones">
+                <h3>Headphones</h3>
+                <p>Wireless deep bass sound.</p>
+                <span>₹1999</span>
+                <button onclick="addToCart('Headphones')">Add to Cart</button>
+                <button onclick="buyNow()">Buy</button>
+            </div>
+
+            <div class="product">
+                <img src="assets/cooker.jpg" alt="Cooker">
+                <h3>Cooker</h3>
+                <p>Stainless steel cooker.</p>
+                <span>₹1499</span>
+                <button onclick="addToCart('Cooker')">Add to Cart</button>
+                <button onclick="buyNow()">Buy</button>
+            </div>
+
+            <div class="product">
+                <img src="assets/fan.jpg" alt="Ceiling Fan">
+                <h3>Ceiling Fan</h3>
+                <p>Energy efficient fan.</p>
+                <span>₹2199</span>
+                <button onclick="addToCart('Ceiling Fan')">Add to Cart</button>
+                <button onclick="buyNow()">Buy</button>
+            </div>
+
+            <div class="product">
+                <img src="assets/laptop.jpg" alt="Laptop">
+                <h3>Laptop</h3>
+                <p>High performance notebook.</p>
+                <span>₹54999</span>
+                <button onclick="addToCart('Laptop')">Add to Cart</button>
+                <button onclick="buyNow()">Buy</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>We provide standard quality items with a simple and smooth shopping experience.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form onsubmit="event.preventDefault(); alert('Message sent!'); this.reset();">
+            <input type="text" placeholder="Your Name" required><br>
+            <input type="email" placeholder="Your Email" required><br>
+            <textarea placeholder="Your Message" required rows="4" cols="30"></textarea><br>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <script src="index.js">
+    </script>
+</body>
+</html>
